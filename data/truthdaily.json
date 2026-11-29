@@ -1,6 +1,13 @@
 {
  "news": [
   {
+   "title": "[심층분석] 올 수능엔 왜 결시율이 다시 높아졌을까",
+   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7483",
+   "date": "2026-11-29T11:37:41+09:00",
+   "summary": "2027학년도 대학수학능력시험에서 최근 수년간 하락하던 1교시 결시율이 반등하면서 그 배경에 관심이 쏠리고 있다. ‘공부의 신’으로 알려진 강성태 공신닷컴 대표는 올해 결시자가 기존 추세에 따른 예상보다 약 5400명 많았다며, 인공지능(AI)을 활용",
+   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202611/7483_14972_4143_v150.jpg"
+  },
+  {
    "title": "[天水山칼럼] 소시오패스와 공산 독재는 자유민주 파괴 공범이다!",
    "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7480",
    "date": "2026-11-29T09:25:49+09:00",
@@ -76,13 +83,6 @@
    "date": "2026-11-28T10:19:47+09:00",
    "summary": "",
    "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202611/7474_14917_374_v150.jpg"
-  },
-  {
-   "title": "[서평] AI 부정·국정난맥의 시대, 이승만의 ‘독립정신’을 다시 읽어야 하는 이유",
-   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7472",
-   "date": "2026-11-28T10:18:30+09:00",
-   "summary": "인공지능(AI)을 활용한 부정 시험으로 절차가 파괴 되어가는 21세기 우리나라의 모습이 마치 구한 말 모습과 흡사하고, 십상시들로 조정이 무너지는 현상을 보면 지금은 이승만 저 ‘독립정신’(비봉출판사) 책 읽기를 권한다는 트루스데일리 독자의 요청이 있",
-   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202611/7472_14928_1349_v150.jpg"
   }
  ],
  "videos": [
@@ -161,5 +161,5 @@
  ],
  "channel": "https://www.youtube.com/channel/UC6fv-T2sGK1iztcbUdt07QQ",
  "site": "https://www.truthdaily.co.kr",
- "updated_at": "2026-11-29T01:01:02.518Z"
+ "updated_at": "2026-11-29T03:01:02.912Z"
 }
