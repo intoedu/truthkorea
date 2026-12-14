@@ -10,7 +10,7 @@ const CHANNEL_ID = 'UC6fv-T2sGK1iztcbUdt07QQ'; // 트루스코리아 공식 유�
 const CHANNEL_URL = 'https://www.youtube.com/channel/' + CHANNEL_ID;
 const N_NEWS = 12;
 const N_VIDEOS = 12;
-const UA = 'Mozilla/5.0 (compatible; TruthKoreaFeedBot/1.0; +https://intoedu.github.io/truthkorea/)';
+const UA = 'Mozilla/5.0 (compatible; TruthKoreaFeedBot/1.0; +https://truthkorea.net/)';
 
 async function get(url) {
   const res = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'ko-KR,ko;q=0.9' }, signal: AbortSignal.timeout(30000) });

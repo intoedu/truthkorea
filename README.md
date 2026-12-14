@@ -309,13 +309,14 @@ Supabase는 글과 사진을 저장하고, 관리자 로그인을 맡는 서비�
 3. **404.html은 사이트 맨 위 폴더를 스스로 찾습니다.** 머리말의 작은 스크립트가 주소가 `/truthkorea/`로 시작하면 그 폴더를, 아니면 `/`(도메인 맨 위, 예: `https://truthkorea.net/`)를 `<base>`로 정합니다. `assets/js/legacy-redirect.js`의 `BASE`도 같은 방식입니다. 그래서 GitHub Pages 하위 폴더에서도, 도메인을 옮긴 뒤에도 고칠 것이 없습니다. 다른 폴더 이름으로 올릴 때만 두 곳의 `truthkorea`를 그 이름으로 바꿉니다.
 4. 호스팅이 준 임시 주소로 먼저 열어 모든 쪽과 휴대전화 화면을 확인합니다.
 5. **도메인 연결(DNS)**: 도메인 등록 업체의 DNS 관리 화면에서 호스팅이 알려 준 값으로 바꿉니다.
-   - 새 도메인은 `truthkorea.net`입니다. GitHub Pages에 연결할 때는 저장소 Settings → Pages → Custom domain에 `truthkorea.net`을 넣고, 도메인 업체에서 A 레코드 4개(185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153)와 `www` CNAME(`intoedu.github.io`)을 설정합니다.
+   - **연결 완료(2026-12-14):** `truthkorea.net`은 후이즈 기본 네임서버(ns1~4.whoisdomain.kr)를 쓰고, 후이즈 「네임서버 고급설정」에 아래 레코드를 넣었습니다. 저장소 맨 위의 `CNAME` 파일(내용 `truthkorea.net`)이 GitHub Pages의 사용자 도메인 설정입니다. 지우면 연결이 끊깁니다.
+   - 처음 설정 방법: 저장소 Settings → Pages → Custom domain에 `truthkorea.net`을 넣고, 도메인 업체에서 A 레코드 4개(185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153)와 `www` CNAME(`intoedu.github.io`)을 설정합니다.
    - 맨 앞이 없는 주소(`@`)는 A 기록(또는 ALIAS/ANAME), `www`는 CNAME 기록으로 연결하는 것이 일반적입니다.
    - 바뀐 기록이 퍼지는 데 몇 분에서 하루 이상 걸릴 수 있습니다.
 6. **보안 연결(HTTPS)**: 호스팅의 자동 인증서 발급을 켭니다.
    **옛 사이트의 https 인증서는 2026년 8월 29일에 만료되었습니다.** 새 주소(truthkorea.net)를 연결하면 GitHub Pages가 새 인증서를 발급합니다. 발급 뒤 `http://` 주소가 `https://`로 넘어가는지 확인합니다.
 7. **카카오톡 미리보기**: 모든 쪽에 `og:title`(트루스코리아), `og:description`(트루스코리아(TRUTHKOREA) · 자유대한민국을 위한 우리의 약속. 서명운동 쪽은 청원 제목), `og:image`가 들어 있습니다. 검색어(`keywords`)는 단체 요청대로 ‘트루스코리아, truthkorea’ 두 개만 넣었습니다.
-   `og:image`와 `og:url`은 카카오톡이 절대 주소만 읽기 때문에 `https://intoedu.github.io/truthkorea/…`로 적혀 있습니다. 도메인이 바뀌면 HTML 파일들에서 이 주소를 모두 바꿉니다.
+   `og:image`와 `og:url`은 카카오톡이 절대 주소만 읽기 때문에 `https://truthkorea.net/…`로 적혀 있습니다. 도메인이 바뀌면 HTML 파일들과 `robots.txt`·`sitemap.xml`에서 이 주소를 모두 바꿉니다.
    `og:url`은 주소가 늘 같은 쪽(처음, 단체 소개, 행사·세미나, 후원하기, 연락처)에만 있습니다. `post.html?id=…`, `news.html?cat=…`, 404 쪽에는 일부러 넣지 않았습니다.
    그래야 미리보기 프로그램이 실제로 보낸 주소(글 번호 포함)를 그대로 쓰고, 서로 다른 글이 한 주소로 합쳐지지 않습니다.
    미리보기 그림은 `assets/img/brand/og-image-1200.jpg`(1200×630, 공항 집회 사진과 상징, ‘트루스코리아 / TRUTHKOREA / 자유대한민국을 위한 우리의 약속’)입니다. 바꾸면 9개 HTML 파일의 `og:image:width`·`og:image:height`도 새 크기로 고칩니다.
