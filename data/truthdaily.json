@@ -1,6 +1,48 @@
 {
  "news": [
   {
+   "title": "[신간] 크리스 권 ‘누가 K-POP을 소유하는가’… 계약·정산·저작권으로 해부한 K팝 산업 이면",
+   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7687",
+   "date": "2026-12-15T18:35:10+09:00",
+   "summary": "K팝은 세계적인 문화산업으로 성장했다. 한국의 아이돌 그룹은 글로벌 음악 차트에 이름을 올리고, 음반과 공연, 팬 플랫폼과 각종 상품을 통해 막대한 경제적 가치를 창출한다. 그러나 세계가 열광하는 무대의 주인공이 그 성공으로 만들어진 모든 권리와 수익",
+   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7687_15708_3319_v150.jpg"
+  },
+  {
+   "title": "[여론조사] 한준호 임명 부적절 77.7%·강유정 67.8%… 전작권은 美보유 55.0%",
+   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7686",
+   "date": "2026-12-15T18:03:35+09:00",
+   "summary": "이재명의 국정운영 긍정평가가 30.2%로 하락하고 부정평가는 67.1%로 상승했다는 여론조사 결과가 나왔다. 정당 지지도에서는 국민의힘이 49.6%로 더불어민주당의 30.1%를 19.5%p 앞섰다. 조희대 대법원장 탄핵과 대통령 재판 재개, 장관 인사",
+   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7686_15704_5543_v150.jpg"
+  },
+  {
+   "title": "감사원 “유승민 딸 교수 채용 부정청탁 있었다”… 그런데 임용 취소는?",
+   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7685",
+   "date": "2026-12-15T15:13:42+09:00",
+   "summary": "감사원이 유승민 전 국민의힘 의원의 딸 유담 인천대 무역학부 교수의 임용 과정에서 채용기준 위반과 부정청탁이 있었다는 감사 결과를 내놨다. 채용 심사위원들이 정해진 심사기준을 제대로 확인하지 않은 채 합격자를 미리 정하고 점수를 부여했으며, 유 전 의",
+   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7685_15699_1256_v150.jpg"
+  },
+  {
+   "title": "[신간] 김종무 교수 ‘영상 언어: 이해와 창작’ 출간… “영상은 보는 것이 아니라 읽는 것이다”",
+   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7684",
+   "date": "2026-12-15T14:29:36+09:00",
+   "summary": "영상이 일상을 지배하는 시대다. 스마트폰을 켜면 숏폼 콘텐츠가 쉴 새 없이 이어지고, 사진과 영상은 뉴스와 광고, 정치적 메시지와 개인의 일상을 전달하는 핵심 수단이 됐다. 누구나 손쉽게 영상을 촬영하고 편집해 유통할 수 있지만, 영상이 어떤 원리로 ",
+   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7684_15697_2725_v150.jpg"
+  },
+  {
+   "title": "[신간] 김형관의 ‘관계의 복리’… “명함이 사라져도 남는 건 신뢰의 힘이다”",
+   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7683",
+   "date": "2026-12-15T13:40:45+09:00",
+   "summary": "성과와 속도가 성공의 기준이 된 시대다. 직장인은 실적을 증명하고, 기업은 성장을 추구하며, 개인은 더 나은 경력과 높은 목표를 향해 달린다. 그러나 직함과 명함, 조직의 울타리가 사라진 뒤에도 곁에 남는 것은 무엇일까. 어려움에 처했을 때 손을 내미",
+   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7683_15693_388_v150.jpg"
+  },
+  {
+   "title": "[TD만평] 부정으로 당선된 후안무치들...",
+   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7682",
+   "date": "2026-12-15T13:13:55+09:00",
+   "summary": "",
+   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7682_15692_726_v150.jpg"
+  },
+  {
    "title": "FBI, 북한 국적자 24명 공개수배… 사이버 범죄 추적",
    "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7681",
    "date": "2026-12-15T02:50:10+09:00",
@@ -8,7 +50,7 @@
    "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7681_15689_4935_v150.jpg"
   },
   {
-   "title": "박선경 장편실화소설 ‘미사키’ 상아탑의 민낯을 묻다… “침묵하는 지성은 정의의 편이 아니다”",
+   "title": "박선경 실화소설 ‘미사키’ 상아탑의 민낯을 묻다… “침묵하는 지성은 정의의 편이 아니다”",
    "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7680",
    "date": "2026-12-15T02:49:23+09:00",
    "summary": "지성의 전당이라 불리는 대학. 진리를 탐구하고 정의를 가르쳐야 할 그곳에서 권력은 어떻게 작동하는가. 부당한 일을 바로잡아야 할 조직이 오히려 자신의 명예와 기득권을 지키기 위해 진실을 외면한다면, 그 안에서 한 개인은 무엇을 할 수 있을까.박선경 작",
@@ -41,48 +83,6 @@
    "date": "2026-12-14T23:45:10+09:00",
    "summary": "2026년 12월 15일 화요일 서울경찰청 집회신고 내역1. 시간 : 13:00~15:00장소 : 무림제지 본사 앞(신사동)신고 인원 : 300명관할서 : 강남 2. 시간 : 14:00~14:50장소 : 신논현역 7번 출구 → 교대역 7번 출구(강남대",
    "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7361_15677_2816_v150.jpg"
-  },
-  {
-   "title": "대학가 넘어 중학생까지… 시국선언 확산",
-   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7676",
-   "date": "2026-12-14T23:44:57+09:00",
-   "summary": "조희대 대법원장 탄핵소추를 둘러싼 시국선언이 전국 대학가를 넘어 중학교까지 확산하는 가운데 경북 구미 지역 4개 대학 학생 대표자들도 공동 시국선언에 나섰다.연합뉴스에 따르면, 국립금오공과대·경운대·한국폴리텍대 구미 캠퍼스·구미대 학생 대표자 등 20",
-   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7676_15678_4345_v150.jpg"
-  },
-  {
-   "title": "韓경제, 제2의 IMF 위기 오나… 부동산·증시·민생경제 동시다발 경고등",
-   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7672",
-   "date": "2026-12-14T16:42:43+09:00",
-   "summary": "경제 전반의 위험 신호가 겹치면서 대한민국 경제가 또다시 외환위기나 글로벌 금융위기와 같은 충격을 겪는 것 아니냐는 우려가 커지고 있다.대한민국 경제가 단순한 경기 둔화를 넘어 복합적인 경제 불안 국면에 진입하고 있다는 경고가 나온다. 부동산 시장의 ",
-   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7672_15651_1825_v150.jpg"
-  },
-  {
-   "title": "李, 결국 ‘거짓말쟁이’ 한준호 임명 강행… 하자투성이 강유정도",
-   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7675",
-   "date": "2026-12-14T16:37:21+09:00",
-   "summary": "이재명이 각종 학력·경력 부풀리기 및 도덕성 논란에 휩싸인 한준호 행정안전부 장관 후보자와 정치후원금 사용 의혹 등이 제기된 강유정 문화체육관광부 장관 후보자의 임명을 14일 강행했다. 국민 여론과 시민단체의 사퇴 요구를 외면한 채 임명 절차를 밀어붙",
-   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7675_15675_3638_v150.jpg"
-  },
-  {
-   "title": "형은 탄핵 발의, 동생은 심판… 김상환 헌재소장 ‘이해충돌’ 논란",
-   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7674",
-   "date": "2026-12-14T16:11:58+09:00",
-   "summary": "조희대 대법원장 탄핵심판이 본격화하는 가운데, 심판을 이끌 김상환 헌법재판소장의 가족관계와 과거 대법관 재직 당시의 행적을 둘러싸고 이해충돌 논란이 확산하고 있다.핵심은 조 대법원장 탄핵소추안 공동발의에 참여한 김준환 더불어민주당 의원이 김 소장의 친",
-   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7674_15674_96_v150.jpg"
-  },
-  {
-   "title": "[TD사설] 결국, 윤석열이 옳았음을 입증하는 비상시국",
-   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7673",
-   "date": "2026-12-14T14:04:39+09:00",
-   "summary": "대한민국 정치가 어디까지 얼마나 더 추락해야 멈출 것인가. 이재명의 사법 리스크를 둘러싼 논란은 끝나지 않았고, 집권 세력은 급기야 대법원장 탄핵까지 추진하는 상황에 이르렀다. 삼권분립의 한 축인 사법부마저 정치적 힘겨루기의 전장으로 끌려 들어가는 현",
-   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7673_15673_059_v150.jpg"
-  },
-  {
-   "title": "네타냐후 퇴진, 美·이란戰 향방 어떻게 되나",
-   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7671",
-   "date": "2026-12-14T05:43:02+09:00",
-   "summary": "도널드 트럼프 미국 대통령이 베냐민 네타냐후 이스라엘 총리의 퇴진 이후 새로 출범한 가디 아이젠코트 정부와 첫 정상급 회동에 나선다. 이란 전쟁이 소강상태에 접어든 가운데 양국 정상이 향후 대이란 군사 대응과 핵 위협 억제 방안을 논의할 것으로 예상돼",
-   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7671_15649_3943_v150.jpg"
   }
  ],
  "videos": [
@@ -161,5 +161,5 @@
  ],
  "channel": "https://www.youtube.com/channel/UC6fv-T2sGK1iztcbUdt07QQ",
  "site": "https://www.truthdaily.co.kr",
- "updated_at": "2026-12-14T19:01:02.723Z"
+ "updated_at": "2026-12-15T14:04:52.078Z"
 }
