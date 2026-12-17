@@ -1,6 +1,13 @@
 {
  "news": [
   {
+   "title": "[속보] 국회분신 최운호 사망",
+   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7717",
+   "date": "2026-12-17T17:34:16+09:00",
+   "summary": "",
+   "thumb": ""
+  },
+  {
    "title": "[최병국칼럼] 개딸들에게 묻는다",
    "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7715",
    "date": "2026-12-17T11:43:58+09:00",
@@ -76,13 +83,6 @@
    "date": "2026-12-16T15:53:08+09:00",
    "summary": "선조들이 목숨 바쳐 지켜온 자유대한민국이 흔들리는 모습을 바라보며, 나는 다시 거리로 나섰다. 분통이 터지고 가슴이 무너져도 멈출 수 없었다. 시가 행진을 하다 새끼발톱이 빠지는 고통을 겪으면서도 내 발걸음은 애국의 현장을 향했다.문득 나 자신에게 묻",
    "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7705_15739_4933_v150.jpg"
-  },
-  {
-   "title": "[조정진칼럼] 스스로 '권력의 개'였음을 고백한 문형배",
-   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7704",
-   "date": "2026-12-16T15:15:37+09:00",
-   "summary": "헌법재판관은 대통령이 임명하지만, 대통령의 사람이 되어서는 안 된다. 임명권자의 기대를 충족하는 것이 아니라 헌법과 법률, 양심에 따라 독립적으로 판단하는 것이 책무다. 그런데 윤석열 대통령 탄핵심판 당시 헌법재판소장 권한대행을 지낸 문형배 전 재판관",
-   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7704_15737_1446_v150.jpg"
   }
  ],
  "videos": [
@@ -161,5 +161,5 @@
  ],
  "channel": "https://www.youtube.com/channel/UC6fv-T2sGK1iztcbUdt07QQ",
  "site": "https://www.truthdaily.co.kr",
- "updated_at": "2026-12-17T07:01:04.043Z"
+ "updated_at": "2026-12-17T09:01:03.246Z"
 }
