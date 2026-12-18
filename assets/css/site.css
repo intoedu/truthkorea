@@ -2533,6 +2533,8 @@ html.js .share__qr:not([hidden]) { animation: rise-in .4s var(--ease-out) both; 
 }
 .dp-poster__brand { margin: 0; font-size: 1.125rem; font-weight: 800; letter-spacing: .18em; color: #FFD6DB; }
 .dp-poster__kicker { margin: 4px 0 18px; font-size: clamp(1.75rem, 1.2rem + 2.4vw, 2.5rem); font-weight: 800; line-height: 1.25; color: #FFFFFF; }
+.dp-poster__photo { margin: 0 0 18px; }
+.dp-poster__img { display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 12px 28px -12px rgba(0, 0, 0, .7); }
 .dp-poster__falls { margin: 0 0 18px; padding: 14px 16px; border: 1px solid rgba(255, 255, 255, .35); border-radius: 12px; background: rgba(0, 0, 0, .25); }
 .dp-poster__falls-title { margin: 0 0 6px; font-size: var(--fs-sub); font-weight: 800; color: var(--gold); }
 .dp-poster__falls-list { margin: 0; padding: 0 0 0 1.1em; font-size: 1.1875rem; font-weight: 700; line-height: 1.7; }
@@ -2540,7 +2542,7 @@ html.js .share__qr:not([hidden]) { animation: rise-in .4s var(--ease-out) both; 
 .dp-poster__line { display: inline-block; }
 .dp-poster__big { display: block; margin-top: 6px; font-size: clamp(2.75rem, 1.8rem + 5vw, 4.5rem); line-height: 1.1; letter-spacing: -.02em; color: var(--gold); }
 .dp-poster__info { display: grid; gap: 6px; margin: 0; font-size: 1.125rem; font-weight: 700; }
-.dp-poster__info div { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.dp-poster__info div { display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; }
 .dp-poster__info dt { color: #FFD6DB; }
 .dp-poster__info dd { margin: 0; }
 .dp-poster__info a { display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; }
