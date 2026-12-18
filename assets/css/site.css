@@ -2510,3 +2510,90 @@ html.js .share__qr:not([hidden]) { animation: rise-in .4s var(--ease-out) both; 
 .sh-more__body { margin-top: 20px; }
 @media (hover: hover) { .sh-more__btn:hover { background: var(--navy-900); color: #FFFFFF; } }
 @media print { .sh-more__body { display: block; } }
+
+/* ===== 34. 서명운동 고르기 탭 · 민주당 해산 서명운동(sign-dp.html) ===== */
+.camp-tabs { background: var(--sk-hero); border-bottom: 1px solid var(--sk-line); }
+.camp-tabs__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 12px 0; list-style: none; }
+.camp-tabs__item { margin: 0; min-width: 0; }
+.camp-tabs__link {
+  display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 56px; padding: 8px 12px;
+  border: 2px solid var(--sk-line); border-radius: 12px; color: #FFFFFF; font-size: 1.125rem; font-weight: 800;
+  line-height: 1.3; text-align: center; text-decoration: none;
+}
+.camp-tabs__link:visited { color: #FFFFFF; }
+.camp-tabs__link[aria-current="page"] { border-color: var(--red-600); background: var(--red-700); }
+.camp-tabs__link:focus-visible { outline: 4px solid var(--focus-y); outline-offset: 2px; }
+.camp-tabs__new { padding: 2px 7px; border-radius: 999px; background: var(--gold); color: var(--navy-900); font-size: .8125rem; font-weight: 800; letter-spacing: .04em; }
+@media (hover: hover) { .camp-tabs__link:not([aria-current]):hover { border-color: #FFFFFF; } }
+
+/* 첫머리 포스터(글자로 만든 판) */
+.dp-poster {
+  width: 100%; padding: 28px var(--gr) 28px var(--gl); color: #FFFFFF;
+  background: radial-gradient(120% 80% at 0% 0%, #5A0A16 0%, rgba(90, 10, 22, 0) 60%), linear-gradient(160deg, #7A0C1C 0%, #2A0A12 55%, #151A23 100%);
+}
+.dp-poster__brand { margin: 0; font-size: 1.125rem; font-weight: 800; letter-spacing: .18em; color: #FFD6DB; }
+.dp-poster__kicker { margin: 4px 0 18px; font-size: clamp(1.75rem, 1.2rem + 2.4vw, 2.5rem); font-weight: 800; line-height: 1.25; color: #FFFFFF; }
+.dp-poster__falls { margin: 0 0 18px; padding: 14px 16px; border: 1px solid rgba(255, 255, 255, .35); border-radius: 12px; background: rgba(0, 0, 0, .25); }
+.dp-poster__falls-title { margin: 0 0 6px; font-size: 1rem; font-weight: 800; color: var(--gold); }
+.dp-poster__falls-list { margin: 0; padding: 0 0 0 1.1em; font-size: 1.1875rem; font-weight: 700; line-height: 1.7; }
+.dp-poster__title { margin: 0 0 18px; font-size: clamp(1.5rem, 1.1rem + 1.8vw, 2.125rem); font-weight: 800; line-height: 1.35; color: #FFFFFF; }
+.dp-poster__line { display: inline-block; }
+.dp-poster__big { display: block; margin-top: 6px; font-size: clamp(2.75rem, 1.8rem + 5vw, 4.5rem); line-height: 1.1; letter-spacing: -.02em; color: var(--gold); }
+.dp-poster__info { display: grid; gap: 6px; margin: 0; font-size: 1.125rem; font-weight: 700; }
+.dp-poster__info div { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.dp-poster__info dt { color: #FFD6DB; }
+.dp-poster__info dd { margin: 0; }
+.dp-poster__info a { color: #FFFFFF; }
+@media (min-width: 1024px) { .dp-poster { padding: 36px 36px 32px; border-radius: 16px; } }
+
+/* 전화서명 단추 */
+.dp-phone {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 10px; margin-top: 14px; min-height: 64px;
+  padding: 10px 16px; border: 2px solid #FFFFFF; border-radius: 12px; color: #FFFFFF; text-decoration: none; font-weight: 800;
+}
+.dp-phone:visited { color: #FFFFFF; }
+.dp-phone .icon { width: 26px; height: 26px; }
+.dp-phone__label { font-size: 1.1875rem; }
+.dp-phone__num { font-size: 1.5rem; letter-spacing: .02em; font-variant-numeric: tabular-nums; }
+.dp-phone:focus-visible { outline: 4px solid var(--focus-y); outline-offset: 2px; }
+@media (hover: hover) { .dp-phone:hover { background: rgba(255, 255, 255, .12); } }
+
+/* 국민이 피흘린다: 세 분 카드 */
+.dp-heroes { display: grid; gap: 16px; margin: 20px 0 0; padding: 0; list-style: none; }
+.dp-hero { margin: 0; min-width: 0; }
+.dp-hero__a { display: flex; flex-direction: column; height: 100%; border: 1px solid var(--sk-grey-line); border-radius: 12px; overflow: hidden; background: #FFFFFF; color: var(--ink); text-decoration: none; }
+.dp-hero__a:visited { color: var(--ink); }
+.dp-hero__a:focus-visible { outline: 4px solid var(--focus-k); outline-offset: 2px; box-shadow: 0 0 0 4px var(--focus-y); }
+.dp-hero__media { display: block; aspect-ratio: 4 / 3; background: #1A1C22; }
+.dp-hero__img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.dp-hero__body { display: flex; flex-direction: column; gap: 6px; flex: 1; padding: 16px 18px 18px; }
+.dp-hero__name { font-size: 1.375rem; font-weight: 800; line-height: 1.35; color: var(--sk-ink); }
+.dp-hero__text { font-size: var(--fs-body); font-weight: 600; line-height: 1.6; color: #2B3443; }
+.dp-hero__more { display: inline-flex; align-items: center; gap: 4px; margin-top: auto; padding-top: 6px; font-weight: 800; color: var(--red-700); }
+.dp-hero__more .icon { width: 20px; height: 20px; }
+.dp-hero__src { font-size: var(--fs-meta); color: var(--muted); line-height: 1.5; }
+@media (hover: hover) { .dp-hero__a:hover { box-shadow: var(--shadow-hover); } .dp-hero__a:hover .dp-hero__more { text-decoration: underline; } }
+@media (min-width: 768px) { .dp-heroes { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.dp-help { margin: 18px 0 0; font-size: var(--fs-meta); color: var(--muted); line-height: 1.6; }
+.dp-help a { font-weight: 700; }
+
+/* 구호 띠, 명단, 끝 안내 */
+.dp-banner { margin: 8px 0 0; padding: 18px 16px; border-radius: 12px; background: var(--sk-hero); color: #FFFFFF; font-size: clamp(1.25rem, 1rem + 1.2vw, 1.625rem); font-weight: 700; line-height: 1.4; text-align: center; }
+.dp-banner strong { color: var(--gold); }
+.dp-names { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+.dp-names__item { margin: 0; padding: 10px 4px; border: 1px solid var(--sk-grey-line); border-radius: 10px; background: var(--sk-grey); font-size: 1.125rem; font-weight: 700; text-align: center; }
+@media (min-width: 600px) { .dp-names { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .dp-names { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.sg-acts__item--wide { grid-column: 1 / -1; }
+.sg-act--cafe { background: #00803A; border-color: #00692F; color: #FFFFFF; }
+.sg-act--cafe:visited { color: #FFFFFF; }
+.sg-act--yt { background: #CC0000; border-color: #A80000; color: #FFFFFF; }
+.sg-act--yt:visited { color: #FFFFFF; }
+.dp-final-tel { margin: 16px 0 0; font-weight: 700; }
+@media print { .camp-tabs, .dp-phone { display: none !important; } }
+/* 어두운 바탕 위의 세 분 카드 칸: 제목과 안내 글을 밝게 */
+.page-sign .dp-heroes-sec .sg-title { color: #FFFFFF; }
+.page-sign .dp-heroes-sec .sg-title::before { background: var(--red-600); }
+.dp-heroes-sec .dp-help { color: var(--sk-sub); }
+.dp-heroes-sec .dp-help a { color: var(--gold); }
+.dp-heroes-sec .dp-help a:visited { color: var(--gold); }
