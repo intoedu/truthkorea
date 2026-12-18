@@ -1,6 +1,13 @@
 {
  "news": [
   {
+   "title": "[장충근칼럼] 중학생도 나섰다",
+   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7732",
+   "date": "2026-12-19T00:10:48+09:00",
+   "summary": "이재명 정권을 둘러싼 정치적 갈등이 새로운 국면에 접어들고 있습니다.인공지능(AI)이 발전하는 시대에 우리 청소년들의 사고력과 판단력 또한 놀라울 정도로 성장하고 있습니다.이제는 중학생들도 사회의 문제를 바라보고 자신의 생각을 당당하게 표현하는 시대입",
+   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7732_15862_1032_v150.jpg"
+  },
+  {
    "title": "닉 스나이더 “한미동맹 회복하려면 신뢰부터”… 트럼프 행정부 전직 당국자, 李정부에 직격탄",
    "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7731",
    "date": "2026-12-18T22:38:04+09:00",
@@ -76,13 +83,6 @@
    "date": "2026-12-18T05:54:25+09:00",
    "summary": "4·19 혁명을 이끌었던 고려대 학생들이 국회의 조희대 대법원장 탄핵소추를 규탄하는 결의안을 압도적 찬성으로 채택했다. 정치권의 사법부 압박 논란 속에서 대학생들이 사법부 독립과 헌법기관 간 견제·균형의 중요성을 공식적으로 제기했다는 점에서 주목된다.",
    "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7719_15835_5350_v150.jpg"
-  },
-  {
-   "title": "드디어 완전 미친 국회… ‘탈북인 강제 북송법’ 발의됐다",
-   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7718",
-   "date": "2026-12-18T05:42:43+09:00",
-   "summary": "대한민국을 찾아 자유를 선택한 탈북인을 북한으로 강제송환할 수 있도록 하는 법안이 국회에서 발의돼 논란이 일고 있다. 이기헌 더불어민주당 의원이 12월 1일 대표발의한 이른바 ‘동해사건 재발 방지 2법’이다.법안의 핵심은 북한에서 살인 등 중대한 비정",
-   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7718_15832_4159_v150.jpg"
   }
  ],
  "videos": [
@@ -161,5 +161,5 @@
  ],
  "channel": "https://www.youtube.com/channel/UC6fv-T2sGK1iztcbUdt07QQ",
  "site": "https://www.truthdaily.co.kr",
- "updated_at": "2026-12-18T14:01:02.616Z"
+ "updated_at": "2026-12-18T16:20:43.580Z"
 }
