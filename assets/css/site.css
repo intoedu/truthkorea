@@ -2598,3 +2598,9 @@ html.js .share__qr:not([hidden]) { animation: rise-in .4s var(--ease-out) both; 
 .dp-heroes-sec .dp-help { color: var(--sk-sub); }
 .dp-heroes-sec .dp-help a { color: var(--gold); }
 .dp-heroes-sec .dp-help a:visited { color: var(--gold); }
+/* 민주당 해산 쪽: 제목 앞 빗금 없음, 포스터 맨 위 추모 그림 */
+.page-sign-dp .page-band__title { padding-left: 0; }
+.page-sign-dp .page-band__title::before { display: none; }
+.dp-poster__photo { margin: 0 0 18px; }
+.dp-poster__img { display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 12px 28px -12px rgba(0, 0, 0, .7); }
+@media (min-width: 1024px) { .page-sign-dp .sg-top__inner { align-items: start; } .page-sign-dp .sg-count { padding-top: 24px; } }
