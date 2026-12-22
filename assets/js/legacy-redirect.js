@@ -42,7 +42,7 @@
     var n = /^\d{1,9}$/.test(wr) ? parseInt(wr, 10) : 0;
     var id = 'legacy-' + bo + '-' + n;
     if (!LIST.hasOwnProperty(bo)) {
-      to = 'index.html';
+      to = 'home.html';
     } else if (SAME.hasOwnProperty(id)) {
       to = 'post.html?id=' + SAME[id];
     } else if (n && MOVED.hasOwnProperty(bo) && MOVED[bo].indexOf(n) !== -1) {
