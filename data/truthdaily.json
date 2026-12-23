@@ -1,6 +1,20 @@
 {
  "news": [
   {
+   "title": "[TD만평] 아주 정직한 레비",
+   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7783",
+   "date": "2026-12-23T12:30:53+09:00",
+   "summary": "",
+   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7783_16037_5750_v150.jpg"
+  },
+  {
+   "title": "[기획] 미래 에너지 산업 판도를 바꾸는 태양전지의 모든 것",
+   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7780",
+   "date": "2026-12-23T12:27:26+09:00",
+   "summary": "기후변화로 인한 탄소중립이 글로벌 핵심 과제로 떠오르면서 태양전지(Solar Cell)가 미래 에너지 산업의 핵심 기술로 주목받고 있다. 태양빛을 직접 전기에너지로 변환하는 태양전지는 친환경 전력 생산과 에너지 자립을 동시에 실현할 수 있는 대표적인 ",
+   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7780_16033_1851_v150.jpg"
+  },
+  {
    "title": "트럼프, 李에 주병기 공정거래위원장 교체 요구 사실인가",
    "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7791",
    "date": "2026-12-23T11:58:02+09:00",
@@ -36,7 +50,7 @@
    "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7787_16065_540_v150.jpg"
   },
   {
-   "title": "고대·중대·釜대·연대 이어 서울대·서강대 ‘曺탄핵소추 규탄 결의안’ 가결",
+   "title": "[속보] 대학생 1만여 명 신촌서 서강대교 넘어 여의도 국회·민주당사로 진격한다",
    "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7786",
    "date": "2026-12-23T01:51:22+09:00",
    "summary": "국회의 조희대 대법원장 탄핵소추를 규탄하는 대학생들의 집단행동이 주요 대학으로 확산하고 있다. 고려대·중앙대·부산대·연세대에 이어 서울대와 서강대에서도 탄핵소추 규탄 결의안이 가결됐다. 이화여대와 경희대 역시 학생총회 개의 정족수를 충족하면서 대학가의",
@@ -69,97 +83,83 @@
    "date": "2026-12-23T00:49:52+09:00",
    "summary": "2026년 12월 23일 수요일 서울경찰청 집회신고 내역 1. 시간 : 14:00~15:30장소 : 청량리역 5번 출구 → 연세로(을지로 등)신고 인원 : 500명관할서 : 동대문·혜화·중부·남대문·마포·서대문 2. 시간 : 13:00~17:00장소 ",
    "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202611/7385_14698_590_v150.jpg"
-  },
-  {
-   "title": "연세대 학생들도 대법원장 탄핵소추 규탄 논의 위해 모였다",
-   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7779",
-   "date": "2026-12-22T17:41:03+09:00",
-   "summary": "",
-   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7779_16032_403_v150.jpg"
-  },
-  {
-   "title": "‘탄핵 규탄’ 대학생들, 23일 오후 8시부터 신촌~서강대교~국회 행진",
-   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7778",
-   "date": "2026-12-22T17:25:42+09:00",
-   "summary": "조희대 대법원장 탄핵소추를 규탄하는 전국 대학생들이 23일 서울 신촌에서 대규모 총궐기 집회를 열고 서강대교를 건너 국회까지 행진한다. 전국 31개 대학이 참여할 예정이며, 주최 측은 5000명 이상이 집결할 것으로 예상하고 있다. 졸업생과 중고교생,",
-   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7778_16031_2434_v150.jpg"
   }
  ],
  "videos": [
   {
-   "id": "7AxvV0Mn_iM",
-   "title": "12.10 부정선거 내란 민주당 해산!",
-   "date": "2026-12-13T08:21:15+00:00",
-   "ago": ""
-  },
-  {
-   "id": "ED7Xf27APtA",
-   "title": "26.12.11 특검앞",
-   "date": "2026-12-11T06:16:48+00:00",
-   "ago": ""
-  },
-  {
-   "id": "kSnQ26uSCZc",
-   "title": "26.11월12일 올공 스케치",
-   "date": "2026-12-09T14:35:43+00:00",
-   "ago": ""
-  },
-  {
-   "id": "JI6NeAMvAYs",
-   "title": "이재명 피고인 재판받아 고등학생의 외침",
-   "date": "2026-12-03T08:06:27+00:00",
-   "ago": ""
-  },
-  {
-   "id": "ILvKE480kww",
-   "title": "26.11.8.일요일 밤의 올공",
-   "date": "2026-11-08T12:46:03+00:00",
-   "ago": ""
-  },
-  {
-   "id": "SNu4AoNtA78",
-   "title": "역사전쟁 체제전쟁ㅡ문화전쟁",
-   "date": "2026-10-31T20:00:10+00:00",
-   "ago": ""
-  },
-  {
-   "id": "0pdG7ydOh38",
-   "title": "케이르네ㅡ애국영화제",
-   "date": "2026-10-31T03:59:51+00:00",
-   "ago": ""
-  },
-  {
-   "id": "kChK-RHdOxc",
-   "title": "2026년 10월 31일",
-   "date": "2026-10-31T03:26:44+00:00",
-   "ago": ""
-  },
-  {
    "id": "t81TqTvIaCE",
    "title": "2026년 10월 28일",
-   "date": "2026-10-28T00:53:20+00:00",
-   "ago": ""
+   "date": "",
+   "ago": "1개월 전"
   },
   {
-   "id": "i0Y0YyzX6sQ",
-   "title": "2026년 10월 28일",
-   "date": "2026-10-28T00:38:51+00:00",
-   "ago": ""
+   "id": "iGyfVSiAqh4",
+   "title": "정부영대표의 소액주주 운동 동참 발언문.[국민연금의결권 행사의 위헌.위법성 검토 국회 세미나]",
+   "date": "",
+   "ago": "4개월 전"
   },
   {
-   "id": "aI4at7Fgd1c",
-   "title": "26.10.27 특검 개표 전날",
-   "date": "2026-10-27T13:52:46+00:00",
-   "ago": ""
+   "id": "_RDDHwIOlqE",
+   "title": "5월의 침묵 제작발표회  | 트루스코리아 정부영 대표",
+   "date": "",
+   "ago": "5개월 전"
   },
   {
-   "id": "EnTdmhRDUYg",
-   "title": "10.3 개천절 올공",
-   "date": "2026-10-03T11:06:29+00:00",
-   "ago": ""
+   "id": "5ty4hofM8vU",
+   "title": "전한길, 5.18 영화 '5월의침묵' 시사회 | 트루스코리아",
+   "date": "",
+   "ago": "7개월 전"
+  },
+  {
+   "id": "CjOC4mr_Jac",
+   "title": "전 국정원요원ㅡ민주화유공자 실명 공개ㅡ이제는 말해야 한다..",
+   "date": "",
+   "ago": "7개월 전"
+  },
+  {
+   "id": "5AUGPLwMJ_8",
+   "title": "전 국정원요원ㅡ민주화유공자 문제점1",
+   "date": "",
+   "ago": "7개월 전"
+  },
+  {
+   "id": "W7_MhnyVpK8",
+   "title": "누가 위대한 지도자인가 | 최광 교수",
+   "date": "",
+   "ago": "8개월 전"
+  },
+  {
+   "id": "fVU2pIgPV6M",
+   "title": "우파 영화 문화 사이트 출시 | 케이르네&트루스코리아",
+   "date": "",
+   "ago": "8개월 전"
+  },
+  {
+   "id": "YfIg0GlCG64",
+   "title": "트럼피즘의 문명사적 이해 | 임명신 박사, 7강",
+   "date": "",
+   "ago": "8개월 전"
+  },
+  {
+   "id": "r3kIKzpL1ss",
+   "title": "대법원 부정선거 은폐기록 | 도태우 변호사",
+   "date": "",
+   "ago": "8개월 전"
+  },
+  {
+   "id": "sgFdKGD93b4",
+   "title": "부정선거 명백한 증거자료, 장학일 목사 | 트루스아카데미 5",
+   "date": "",
+   "ago": "8개월 전"
+  },
+  {
+   "id": "lyelWvSU0kA",
+   "title": "탈냉전기 미국의 세계전략 | 조정진 대표기자",
+   "date": "",
+   "ago": "8개월 전"
   }
  ],
  "channel": "https://www.youtube.com/channel/UC6fv-T2sGK1iztcbUdt07QQ",
  "site": "https://www.truthdaily.co.kr",
- "updated_at": "2026-12-23T03:01:25.365Z"
+ "updated_at": "2026-12-23T04:01:03.160Z"
 }
