@@ -375,3 +375,11 @@ Supabase는 글과 사진을 저장하고, 관리자 로그인을 맡는 서비�
 - `.github/workflows/update-feeds.yml`이 이 일을 매시간 합니다. GitHub의 예약 실행은 몇 시간씩 밀릴 수 있어서, 한 번 시작하면 약 5시간 50분 동안 머물며 매시간 직접 받아 오고, 끝나면 대기 중이던 다음 실행이 이어 받습니다. 바뀐 것이 있을 때만 main에 커밋합니다.
 - 바로 한 번 돌리려면 GitHub → Actions → ‘트루스데일리 소식 자동 업데이트’ → Run workflow.
 - 채널이나 기사 출처를 바꾸려면 `scripts/update-feeds.mjs` 맨 위의 `RSS`·`CHANNEL_ID`와 `assets/js/feeds.js`의 `CHANNEL`을 함께 바꿉니다.
+
+## 서명운동 참가 인원 자동 업데이트
+
+- `scripts/update-sign-counts.mjs`가 매시간(같은 GitHub Actions 작업 안에서) 구글 설문 응답 수를 읽어 `data/sign-stats.json`(국회해산)과 `data/sign-stats-dp.json`(민주당 해산)의 `count`·`as_of`를 고칩니다.
+- 읽을 주소는 `data/sign-sources.json`의 `csv`에 넣습니다. 비어 있으면 그 서명운동은 지금처럼 손으로 고칩니다.
+- 주소 만드는 법(설문 관리자가 한 번만): 설문 → 응답 → Sheets에 연결 → 그 시트에 새 탭 「숫자」를 만들고 A1 칸에 `=COUNTA('설문지 응답 시트1'!A2:A)` → 파일 → 공유 → 웹에 게시 → **「숫자」 탭만**, 형식 CSV → 게시 → 나온 주소를 `csv`에 넣습니다.
+- **응답 시트 전체를 게시하지 마세요.** 서명하신 분들의 이름·전화번호가 공개됩니다. 스크립트는 구글 시트 「웹에 게시」 CSV 주소만 받습니다.
+- 민주당 해산 쪽(`sign-dp.html`)은 숫자가 들어오기 전까지 참가 인원 칸과 「N명 남았습니다」를 숨깁니다.

@@ -1,4 +1,5 @@
-# 트루스데일리 새 기사와 트루스코리아 유튜브 새 영상을 매시간 받아 data/truthdaily.json 에 저장합니다.
+# 트루스데일리 새 기사와 트루스코리아 유튜브 새 영상을 매시간 받아 data/truthdaily.json 에 저장하고,
+# 서명운동 참가 인원(구글 설문 응답 수)을 data/sign-stats*.json 에 맞춥니다(scripts/update-sign-counts.mjs).
 # GitHub의 예약 실행(schedule)은 붐빌 때 몇 시간씩 밀리거나 건너뛰어지므로,
 # 한 번 시작하면 약 5시간 50분 동안 머물면서 매시간 직접 받아 옵니다(공개 저장소라 Actions 사용료 없음).
 # 다음 예약 실행은 앞 실행이 끝날 때까지 기다렸다가 이어서 시작하므로(concurrency) 빈 시간이 생기지 않습니다.
@@ -39,8 +40,9 @@ jobs:
             # 그사이 main에 올라온 변경을 먼저 받아 둡니다(사이트 수정과 겹치지 않게)
             git pull --rebase --quiet origin "${GITHUB_REF_NAME}" || git rebase --abort || true
             node scripts/update-feeds.mjs || echo "이번 회차는 건너뜁니다."
-            if ! git diff --quiet -- data/truthdaily.json; then
-              git add data/truthdaily.json
+            node scripts/update-sign-counts.mjs || echo "서명 인원은 이번 회차에 건너뜁니다."
+            if ! git diff --quiet -- data/truthdaily.json data/sign-stats.json data/sign-stats-dp.json; then
+              git add data/truthdaily.json data/sign-stats.json data/sign-stats-dp.json
               git commit -m "트루스데일리 소식 자동 업데이트" --quiet
               pushed=0
               for try in 1 2 3; do

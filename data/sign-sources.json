@@ -1,0 +1,11 @@
+{
+  "_설명": "구글 설문 응답 시트의 '숫자' 탭(A1 칸에 =COUNTA(응답 시트!A2:A))을 파일→공유→웹에 게시→CSV로 게시한 주소를 넣습니다. 비워 두면 그 서명운동 숫자는 손으로 고칩니다.",
+  "sign": {
+    "stats": "data/sign-stats.json",
+    "csv": ""
+  },
+  "sign-dp": {
+    "stats": "data/sign-stats-dp.json",
+    "csv": ""
+  }
+}
