@@ -2604,3 +2604,6 @@ html.js .share__qr:not([hidden]) { animation: rise-in .4s var(--ease-out) both; 
 .dp-poster__photo { margin: 0 0 18px; }
 .dp-poster__img { display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 12px 28px -12px rgba(0, 0, 0, .7); }
 @media (min-width: 1024px) { .page-sign-dp .sg-top__inner { align-items: start; } .page-sign-dp .sg-count { padding-top: 24px; } }
+/* 민주당 해산 첫머리 오른쪽: 공유 단추 아래 영상 */
+.dp-video { margin-top: 28px; }
+.dp-video__title { margin: 0 0 12px; font-size: clamp(1.375rem, 1.1rem + 1.2vw, 1.75rem); font-weight: 800; line-height: 1.35; color: #FFFFFF; }
