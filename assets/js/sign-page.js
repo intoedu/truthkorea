@@ -1,7 +1,6 @@
 /* 트루스코리아: 서명운동 화면(sign.html)의 안내 부분 (옛 서명 화면을 옮긴 것)
    - 참가 신청 인원: [data-sg-stats="파일"](없으면 data/sign-stats.json) {count, goal, as_of}을 읽어 숫자 칸과 ‘N명 남았습니다’를 맞추고, 화면에 들어올 때 한 번 세어 올립니다.
-     숫자는 GitHub Actions가 매시간 구글 설문 응답 수(웹에 게시한 ‘숫자’ 탭)를 읽어 고칩니다(scripts/update-sign-counts.mjs, data/sign-sources.json).
-     게시 주소가 없는 서명운동은 관리자가 파일의 숫자와 날짜를 직접 고칩니다.
+     (옛 서명 화면처럼 자동으로 세지 않습니다. 관리자가 이 파일의 숫자와 날짜를 직접 고칩니다.)
      data-sg-hide-empty가 있는 칸은 숫자가 있을 때만 보입니다([data-sg-final-left]도 함께).
      파일을 읽지 못하거나 자바스크립트가 꺼져 있으면 sign.html에 적힌 숫자가 그대로 보입니다.
    - 명단: data/sign-list.json의 people[]을 9명씩 보여 줍니다. 9명보다 많을 때만 ‘이전/다음 명단’ 단추가 나옵니다.
