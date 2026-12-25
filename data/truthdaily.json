@@ -1,6 +1,20 @@
 {
  "news": [
   {
+   "title": "[TD만평] 마러라고 사진 한 컷에 13조",
+   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7917",
+   "date": "2026-12-25T22:26:36+09:00",
+   "summary": "",
+   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7917_16216_852_v150.jpg"
+  },
+  {
+   "title": "[단독] 전한길 ‘청년당’, 자유민주당과 합당… 크리스마스의 선물",
+   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7918",
+   "date": "2026-12-25T22:13:24+09:00",
+   "summary": "국민의힘이 내부 권력투쟁과 노선 갈등으로 보수 지지층의 결집에 어려움을 겪고 있는 가운데, 전한길 원웨이뉴스 대표가 추진해 온 (가칭)청년당·한미동맹당 창당 작업이 자유민주당(대표권한대행 김병관)과의 합당으로 새로운 국면을 맞았다. 윤어게인과 부정선거",
+   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7918_16220_3846_v150.jpg"
+  },
+  {
    "title": "[신백훈칼럼] ‘진짜 사나이’는 군대에만 있지 않았다!",
    "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7912",
    "date": "2026-12-25T15:39:47+09:00",
@@ -69,20 +83,6 @@
    "date": "2026-12-25T01:13:25+09:00",
    "summary": "2026년 12월 25일 금요일 서울경찰청 집회신고 내역 1. 시간 : 11:00~13:00장소 : 동화면세점 앞(세종대로)신고 인원 : 500명관할서 : 종로 2. 시간 : 15:30~17:00장소 : 옛 효자파출소 앞(효자동)신고 인원 : 500명",
    "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202611/7391_14696_5248_v150.jpg"
-  },
-  {
-   "title": "전남대도 ‘대법원장 탄핵’ 규탄… 포스텍·아주대·경기대·제주대도 합류",
-   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7906",
-   "date": "2026-12-24T13:50:00+09:00",
-   "summary": "전남대에서도 조희대 대법원장 탄핵소추를 규탄하는 학생들의 공식 입장이 채택됐다. 포스텍(POSTECH)과 아주대·경기대·제주대에서도 탄핵소추 규탄 결의안이 잇따라 가결됐다.고려대학교에서 시작된 대학생들의 움직임이 수도권과 영남권을 넘어 광주·전남과 제",
-   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7906_16176_4911_v150.jpg"
-  },
-  {
-   "title": "“3000명 중 극우는 저 하나”… 박준영 연대생, 학생총회서 민주당 ‘극우 프레임’ 정면 비판",
-   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7905",
-   "date": "2026-12-24T13:13:22+09:00",
-   "summary": "대학가에서 조희대 대법원장 탄핵소추 반대 움직임이 확산하는 가운데, 애국우파 대학생 운동‘자유대학’을 이끌었던 박준영 연세대 공과대학 전기전자공학부 2019학번이 학생총회에서 더불어민주당의 이른바 ‘극우 프레임’을 정면으로 비판해 주목받고 있다.박준영",
-   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7905_16173_1059_v150.jpg"
   }
  ],
  "videos": [
@@ -161,5 +161,5 @@
  ],
  "channel": "https://www.youtube.com/channel/UC6fv-T2sGK1iztcbUdt07QQ",
  "site": "https://www.truthdaily.co.kr",
- "updated_at": "2026-12-25T07:01:03.185Z"
+ "updated_at": "2026-12-25T14:51:11.103Z"
 }
