@@ -1,6 +1,13 @@
 {
  "news": [
   {
+   "title": "[TD만평] 청소년 교복행진… 희망 봤다!",
+   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7940",
+   "date": "2026-12-27T21:52:48+09:00",
+   "summary": "",
+   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7940_16288_374_v150.jpg"
+  },
+  {
    "title": "‘대법원장 탄핵 규탄’ 여의도에 중고생도 수만 명 모였다",
    "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7939",
    "date": "2026-12-27T13:27:51+09:00",
@@ -76,13 +83,6 @@
    "date": "2026-12-27T11:33:24+09:00",
    "summary": "",
    "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7921_16236_3722_v150.jpg"
-  },
-  {
-   "title": "자교모, 청와대 앞 시국선언 “이재명 퇴진하라”",
-   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7931",
-   "date": "2026-12-27T05:04:38+09:00",
-   "summary": "자유와정의를실천하는교수모임(자교모)이 대한민국의 법치와 정의 회복을 요구하며 이재명의 자진 퇴진을 촉구하는 2차 시국선언을 발표했다.코리아드림뉴스에 따르면, 자교모는 26일 오전 11시 청와대 앞 분수대에서 ‘대한민국의 법치와 정의를 위해 이재명은 스",
-   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7931_16273_349_v150.jpg"
   }
  ],
  "videos": [
@@ -161,5 +161,5 @@
  ],
  "channel": "https://www.youtube.com/channel/UC6fv-T2sGK1iztcbUdt07QQ",
  "site": "https://www.truthdaily.co.kr",
- "updated_at": "2026-12-27T08:01:01.930Z"
+ "updated_at": "2026-12-27T13:31:41.610Z"
 }
