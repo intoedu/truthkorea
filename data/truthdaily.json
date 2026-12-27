@@ -1,6 +1,20 @@
 {
  "news": [
   {
+   "title": "[TD만평] 어~ 이상하네?",
+   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7924",
+   "date": "2026-12-27T23:06:40+09:00",
+   "summary": "",
+   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7924_16239_5659_v150.jpg"
+  },
+  {
+   "title": "좌이유도 고발해야지!",
+   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7946",
+   "date": "2026-12-27T22:56:02+09:00",
+   "summary": "",
+   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7946_16310_5531_v150.jpg"
+  },
+  {
    "title": "[TD만평] 청소년 교복행진… 희망 봤다!",
    "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7940",
    "date": "2026-12-27T21:52:48+09:00",
@@ -69,20 +83,6 @@
    "date": "2026-12-27T11:36:34+09:00",
    "summary": "",
    "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7923_16238_4940_v150.jpg"
-  },
-  {
-   "title": "[TD만평] 니가 왕이가?",
-   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7922",
-   "date": "2026-12-27T11:35:12+09:00",
-   "summary": "",
-   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7922_16237_3832_v150.jpg"
-  },
-  {
-   "title": "[TD만평] G20 국격?",
-   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7921",
-   "date": "2026-12-27T11:33:24+09:00",
-   "summary": "",
-   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7921_16236_3722_v150.jpg"
   }
  ],
  "videos": [
@@ -161,5 +161,5 @@
  ],
  "channel": "https://www.youtube.com/channel/UC6fv-T2sGK1iztcbUdt07QQ",
  "site": "https://www.truthdaily.co.kr",
- "updated_at": "2026-12-27T13:31:41.610Z"
+ "updated_at": "2026-12-27T15:01:02.543Z"
 }
