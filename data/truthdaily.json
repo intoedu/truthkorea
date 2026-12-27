@@ -1,6 +1,13 @@
 {
  "news": [
   {
+   "title": "2026년 12월 28일 서울경찰청 집회정보",
+   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7400",
+   "date": "2026-12-28T01:39:18+09:00",
+   "summary": "2026년 12월 28일 월요일 서울경찰청 집회신고 내역 1. 시간 : 10:00~11:30장소 : DL이앤씨 앞(마곡동)신고 인원 : 200명관할서 : 강서 2. 시간 : 11:00~13:00장소 : 홈플러스 본사 앞(등촌동)신고 인원 : 100명관",
+   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202611/7400_14693_4356_v150.jpg"
+  },
+  {
    "title": "[TD만평] 어~ 이상하네?",
    "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7924",
    "date": "2026-12-27T23:06:40+09:00",
@@ -76,13 +83,6 @@
    "date": "2026-12-27T11:39:47+09:00",
    "summary": "",
    "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7935_16280_1154_v150.jpg"
-  },
-  {
-   "title": "[TD만평] 후니와 아이유가?",
-   "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7923",
-   "date": "2026-12-27T11:36:34+09:00",
-   "summary": "",
-   "thumb": "https://www.truthdaily.co.kr/news/thumbnail/202612/7923_16238_4940_v150.jpg"
   }
  ],
  "videos": [
@@ -161,5 +161,5 @@
  ],
  "channel": "https://www.youtube.com/channel/UC6fv-T2sGK1iztcbUdt07QQ",
  "site": "https://www.truthdaily.co.kr",
- "updated_at": "2026-12-27T15:01:02.543Z"
+ "updated_at": "2026-12-27T17:01:02.094Z"
 }
